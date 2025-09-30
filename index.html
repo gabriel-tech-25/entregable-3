@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>entregable 3</title>
+</head>
+
+<body>
+    <button class="btn">click</button>
+    <span></span>
+    <script>
+
+        let continuar = true;
+        while (continuar) {
+            let numero1 = parseFloat(prompt("Ingrese el primer número: "));
+            let numero2 = parseFloat(prompt("Ingrese el segundo número: "));
+            let operacion = parseInt(prompt("1. Suma,\n 2. Resta,\n 3.Multiplicación,\n 4.Division"));
+            let salir;
+
+            if (operacion == 0) {
+                alert("Gracias por usar la calculadora");
+                continuar = false;
+                break;
+            }
+
+            function realizarOperacion(numero1, numero2, operacion) {
+                if (operacion == 1) {
+                    return numero1 + numero2;
+                } else if (operacion == 2) {
+                    return numero1 - numero2;
+                } else if (numero1 == 3) {
+                    return numero1 * numero2;
+                } else if (operacion == 4) {
+                    return numero2 == 0 ? "Ningún número se puede dividir entre (0)" : numero1 / numero2;
+                } else {
+                    return "Operación invalida...";
+                }
+            }
+            let resultado = realizarOperacion(numero1, numero2, operacion);
+            alert("El resultado de la operación es: " + resultado);
+        }
+
+    </script>
+</body>
+
+</html>
